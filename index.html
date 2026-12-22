@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jagan Kumar Galla portfolio</title>
+<meta name="claude:search" content="Personal portfolio for a business intelligence and data engineer. Visitors read a short profile, impact figures by role, four project case studies with links to code, a career route, skills and contact links. Styled like a survey map with contour lines and a magenta route showing how data travels from legacy systems to dashboards. Also called a resume website, data analyst portfolio or personal site.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123341);--land:light-dark(#fbfbf2,#0d1c24);--brown:light-dark(#a8551b,#d98a4e);--ink:light-dark(#13242e,#e7eef2);--mute:light-dark(#4b5c66,#9fb2bd);--mag:light-dark(#d6127e,#ff4fae);--line:light-dark(#e2dfcf,#23404d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--land);color:var(--ink);font:16.5px/1.6 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:800;line-height:1.05;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px}.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--land);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:18px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
+nav b{font-weight:800;margin-right:auto}
+nav a{text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{color:var(--mag)}
+</style>
+<nav><div class="wrap"><b>Jagan Kumar Galla</b><a href="#work">Projects</a><a href="#route">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+
+<style>
+.hero{background:var(--sea);padding-block:0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);align-items:stretch}
+.legend{background:var(--land);border:2px solid var(--ink);margin:clamp(20px,4vw,48px) 0;padding:clamp(20px,3vw,36px);align-self:center}
+.legend h1{font-size:clamp(36px,5vw,52px)}
+.legend .role{color:var(--brown);font-weight:600;font-size:19px;margin:10px 0 14px}
+.legend p{margin:0 0 18px;max-width:60ch}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border:2px solid var(--ink);font-weight:800;text-decoration:none}
+.btn.on{background:var(--mag);border-color:var(--mag);color:#fff}
+.btn:focus-visible{outline:3px solid var(--mag);outline-offset:2px}
+.map{width:100%;height:100%;min-height:340px;display:block}
+@media(max-width:820px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.map{min-height:280px;order:-1}.legend{margin-top:0}}
+</style>
+<header class="band hero">
+ <div class="wrap">
+  <div class="legend">
+   <h1>Jagan Kumar Galla</h1>
+   <div class="role">Business Intelligence &amp; Data Engineer</div>
+   <p>I move messy enterprise data from where it is to where decisions get made, and prove it's right on the way. I have 7 years across banking, a state Medicaid program, higher-ed ERP and e-commerce: Power BI and SQL reporting, Databricks pipelines, and validated ERP migrations.</p>
+   <div class="btns">
+    <a class="btn on" href="https://github.com/jagangalla1999">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/jagan-kumar-719b89183">LinkedIn</a>
+    <a class="btn" href="#contact">Contact</a>
+   </div>
+  </div>
+  <svg class="map" viewBox="0 0 700 520" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Map of a data route from legacy systems through validation and a warehouse to dashboards">
+   <g fill="none" stroke="var(--brown)" stroke-opacity=".45" stroke-width="1.4">
+    <path d="M60 420c90-60 160-40 230-90s120-150 230-130 150 60 190 40"/>
+    <path d="M40 460c110-70 190-40 270-100s130-170 250-150 140 70 180 55"/>
+    <path d="M90 380c70-50 140-30 200-75s110-130 210-110 120 45 170 30"/>
+    <path d="M130 340c60-40 110-25 160-60s95-100 180-85 100 35 140 22"/>
+    <path d="M180 300c45-30 85-18 120-44s75-70 140-60 75 25 110 15"/>
+    <path d="M-10 200c80 20 120-30 190-10s90 70 160 50"/>
+    <path d="M-10 160c90 25 130-30 200-10s100 70 170 50"/>
+   </g>
+   <ellipse cx="455" cy="205" rx="70" ry="34" fill="var(--land)" stroke="var(--brown)" stroke-width="1.4"/>
+   <ellipse cx="455" cy="205" rx="40" ry="18" fill="none" stroke="var(--brown)" stroke-width="1.4"/>
+   <path d="M95 400 C170 380 190 300 255 285 S350 300 380 250 S430 180 455 205 S560 160 610 120" fill="none" stroke="var(--mag)" stroke-width="5" stroke-dasharray="14 9" stroke-linecap="round"/>
+   <g font-family="Overpass,sans-serif" font-weight="800" font-size="17" fill="var(--ink)">
+    <g transform="translate(95 400)"><circle r="12" fill="var(--land)" stroke="var(--ink)" stroke-width="3"/><circle r="4" fill="var(--ink)"/><text x="-10" y="38">Legacy ERP &amp; source files</text></g>
+    <g transform="translate(255 285)"><rect x="-11" y="-11" width="22" height="22" fill="var(--land)" stroke="var(--ink)" stroke-width="3"/><text x="-60" y="40">Validation checks</text></g>
+    <g transform="translate(455 205)"><polygon points="0,-15 14,10 -14,10" fill="var(--brown)" stroke="var(--ink)" stroke-width="2.5"/><text x="-48" y="-26">Warehouse</text></g>
+    <g transform="translate(610 120)"><circle r="14" fill="var(--mag)" stroke="var(--ink)" stroke-width="3"/><text x="-190" y="-24">Dashboards &amp; decisions</text></g>
+   </g>
+   <g font-family="Overpass,sans-serif" font-size="13" fill="var(--mute)">
+    <text x="300" y="470">Python · SQL · PySpark</text>
+    <text x="470" y="300">Databricks · Snowflake · Oracle</text>
+    <text x="470" y="70">Power BI · Tableau · QuickSight</text>
+   </g>
+   <g transform="translate(640 470)" fill="var(--ink)"><polygon points="0,-28 7,0 0,-6 -7,0"/><text y="18" text-anchor="middle" font-family="Overpass,sans-serif" font-weight="800" font-size="14">N</text></g>
+  </svg>
+ </div>
+</header>
+
+<style>
+.impact h2,.work h2,.route h2,.skills h2,.contact h2{font-size:clamp(30px,4vw,44px);margin-bottom:8px}
+.sub{color:var(--mute);margin:0 0 26px;max-width:62ch}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:2px solid var(--ink)}
+.stat{padding:20px 18px 6px 0;border-right:1px solid var(--line);margin-right:18px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:clamp(34px,4.4vw,50px);font-weight:800;line-height:1;color:var(--mag)}
+.stat span{display:block;font-weight:600;margin:8px 0 2px}
+.stat small{color:var(--mute);font-size:14px}
+@media(max-width:820px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(2){border-right:0}}
+</style>
+<section class="band impact">
+ <div class="wrap">
+  <h2>Validation time cut from 6 hours to 20 minutes</h2>
+  <p class="sub">A few of the numbers behind the work, each from a real role.</p>
+  <div class="stats">
+   <div class="stat"><b>3.2M</b><span>records validated per cycle</span><small>42 tables, ERP migration · UAH</small></div>
+   <div class="stat"><b>118</b><span>mapping errors caught</span><small>before cutover · UAH</small></div>
+   <div class="stat"><b>250+</b><span>dashboard users</span><small>14 Power BI dashboards, 9 teams · Wells Fargo</small></div>
+   <div class="stat"><b>99.5%</b><span>accuracy against source</span><small>18 Medicaid program reports · State of Arizona</small></div>
+  </div>
+ </div>
+</section>
+
+<style>
+.work{background:var(--sea)}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--land);border:2px solid var(--ink);padding:24px;display:flex;flex-direction:column;gap:12px}
+.card h3{font-size:24px}
+.card .tag{color:var(--brown);font-weight:600;font-size:15px}
+.card p{margin:0}
+.card ul{margin:0;padding-left:18px}
+.card .stack-l{font-size:14px;color:var(--mute);margin-top:auto}
+.card a.go{font-weight:800;color:var(--mag);text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.card a.go:hover{text-decoration:underline}
+@media(max-width:820px){.cards{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band work" id="work">
+ <div class="wrap">
+  <h2>Eight projects, each a real problem from real work</h2>
+  <p class="sub">Open-source rebuilds on synthetic data: no employer code or records. Each repo runs end to end in seconds and ships with tests.</p>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+
+<style>
+.steps{list-style:none;margin:0;padding:0;position:relative}
+.steps::before{content:"";position:absolute;left:11px;top:8px;bottom:8px;border-left:4px dashed var(--mag)}
+.steps li{position:relative;padding:0 0 30px 46px}
+.steps li::before{content:"";position:absolute;left:0;top:4px;width:26px;height:26px;border-radius:50%;background:var(--land);border:3px solid var(--ink)}
+.steps li:first-child::before{background:var(--mag);border-color:var(--mag)}
+.steps h3{font-size:22px}
+.steps .when{color:var(--brown);font-weight:600;font-size:15px;margin:4px 0 6px}
+.steps p{margin:0;max-width:70ch}
+</style>
+<section class="band route" id="route">
+ <div class="wrap">
+  <h2>The route so far</h2>
+  <p class="sub">7 years: banking, government health, higher-ed ERP and e-commerce.</p>
+  <ol class="steps" id="steps"></ol>
+ </div>
+</section>
+
+<style>
+.skills{background:var(--ink);color:var(--land)}
+.skills .sub{color:var(--sea)}
+.sk{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.sk h3{font-size:19px;color:var(--sea);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{border:1.5px solid var(--sea);padding:4px 10px;font-size:15px}
+.creds{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px 28px;font-weight:600}
+.creds span::before{content:"▲ ";color:var(--mag)}
+@media(max-width:820px){.sk{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band skills" id="skills">
+ <div class="wrap">
+  <h2>Toolbox</h2>
+  <p class="sub">Tools I've used in production, grouped by what they're for.</p>
+  <div class="sk" id="sk"></div>
+  <div class="creds"><span>MS Business Intelligence &amp; Analytics, Stevens Institute of Technology</span><span>B.Tech Computer Science, GITAM</span><span>CBAP (IIBA)</span><span>Databricks Data Engineer Associate</span><span>Microsoft PL-300</span></div>
+ </div>
+</section>
+
+<style>
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center}
+.contact p{margin:0 0 10px;max-width:60ch}
+.mail{font-size:clamp(18px,2.4vw,24px);font-weight:800;overflow-wrap:anywhere}
+footer{padding:18px max(5vw,16px);border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band contact" id="contact">
+ <div class="wrap">
+  <div>
+   <h2>Let's talk data</h2>
+   <p class="sub">Open to BI, data engineering, analytics and AI-enablement roles: remote, hybrid or on-site, and open to relocation.</p>
+  </div>
+  <div>
+   <p class="mail">jagangalla01@gmail.com</p>
+   <div class="btns"><a class="btn on" href="https://www.linkedin.com/in/jagan-kumar-719b89183">LinkedIn</a><a class="btn" href="https://github.com/jagangalla1999">GitHub</a><button class="btn" id="copy" type="button" style="background:none;color:inherit;font:inherit;font-weight:800;cursor:pointer">Copy email</button></div>
+  </div>
+ </div>
+</section>
+<footer><div class="wrap">© 2026 Jagan Kumar Galla · Project data is synthetic; impact numbers are from real roles.</div></footer>
+
+<script>
+{
+const G='https://github.com/jagangalla1999/';
+const projects=[
+ {n:'LLM SQL Assistant',r:'llm-sql-assistant',t:'AI engineering · Claude API',
+  p:'Business users ask questions in plain English; Claude writes the SQL and a safety guard checks every query before it touches the database.',
+  b:['Blocks writes, file access and unknown tables (8 attack tests)','Execution-accuracy eval harness on 12 business questions','Every answer shows the SQL behind it'],
+  s:'Claude API · DuckDB · Python'},
+ {n:'Policy Q&A with RAG',r:'rag-policy-qa',t:'AI engineering · RAG',
+  p:'Answers HR, finance and IT policy questions only from the policy text, citing the exact section, and says so when the policies don\'t cover it.',
+  b:['Right section in top 3 for 18 of 18 test questions','Mandatory citations like [travel_expense_policy#2]','Known gaps documented, not hidden'],
+  s:'BM25 retrieval · Claude API · Python'},
+ {n:'Invoice P2P Automation',r:'invoice-p2p-automation',t:'AI + finance automation',
+  p:'Three-way match of invoices to purchase orders and receipts, routing each exception to the team that can fix it; Claude reads emailed invoices.',
+  b:['94% auto-approved, every injected exception caught','$113K of duplicate invoices held','Extracted fields validated before they are trusted'],
+  s:'Python · Claude API · pytest'},
+ {n:'ERP Migration Validator',r:'erp-migration-validator',t:'Python · data migration',
+  p:'Config-driven source-to-target checks for ERP migrations. A JSON mapping spec defines what "correct" means, so a new object is a new file, not new code.',
+  b:['Key, field, domain and control-total checks','Exceptions list the business can work from, plus an HTML report','Finds all 37 injected defects in 50,000 rows in about 0.3 s'],
+  s:'Python · pandas · pytest'},
+ {n:'Medicaid Claims Analytics',r:'claims-analytics-sql',t:'SQL · healthcare',
+  p:'A claims warehouse with a star schema and member-month fact table, answering what health-plan leadership asks: PMPM, ER use, denials, payment lag.',
+  b:['Seven data-quality gates stop the build on bad data','Window functions for rolling PMPM and spend concentration','Flags a provider denying at 5.9× the network rate'],
+  s:'SQL (DuckDB) · Python · matplotlib'},
+ {n:'Trade Reconciliation in dbt',r:'trade-reconciliation-dbt',t:'dbt · capital markets',
+  p:'Reconciles front-office trade bookings against the custodian feed every morning: finds each break, sizes it in dollars and ages it.',
+  b:['Staging → pairing → breaks fact → control reports','21 dbt tests, incl. a custom completeness control','Finds every injected break; 99.35% match rate on 8,000 trades'],
+  s:'dbt · DuckDB · SQL · Python'},
+ {n:'Retail Lakehouse Pipeline',r:'retail-lakehouse-pipeline',t:'Data engineering · e-commerce',
+  p:'Incremental bronze → silver → gold pipeline for messy daily order files: the Databricks / Delta Lake pattern, small enough for a laptop.',
+  b:['Watermarked incremental loads; re-runs change nothing','MERGE upserts for late status updates, dedupe by latest version','Bad rows quarantined with the rule that caught them (750 of 750)'],
+  s:'Python · SQL · DuckDB · Parquet · pytest'},
+ {n:'AI Job-Search Agents',r:'ai-job-search-agents',t:'AI agents · automation',
+  p:'A team of scheduled Claude agents that runs my own job search: finding roles, scoring fit, tailoring and drafting, with a human approving every send.',
+  b:['Daily operator brief and a single "needs a human" queue','Fit scorer with hard blockers and skill-gap penalties','Explicit guardrails: drafts only, no credentials, honest content'],
+  s:'Claude agents · Python · Markdown memory'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('cards').innerHTML=projects.map(x=>`<article class="card"><div class="tag">${esc(x.t)}</div><h3>${esc(x.n)}</h3><p>${esc(x.p)}</p><ul>${x.b.map(i=>`<li>${esc(i)}</li>`).join('')}</ul><div class="stack-l">${esc(x.s)}</div><a class="go" href="${G+x.r}">View code on GitHub →</a></article>`).join('');
+
+const roles=[
+ {h:'Business Intelligence Engineer · University of Alabama in Huntsville',w:'Feb 2026 – Present',
+  p:'Validating the finance side of a Banner → Oracle Cloud ERP migration: 42 tables and 3.2M records per conversion cycle over 4 cycles. Python and Oracle SQL checks cut each cycle from 6 hours to 20 minutes, caught 118 mapping errors before cutover, and documented 1,400+ field mappings.'},
+ {h:'Business Data Analyst · Wells Fargo',w:'Nov 2024 – Jan 2026',
+  p:'Built 14 Power BI dashboards for 250+ users across 9 teams on trade, position and reconciliation data. Automated data-quality checks cut bad records reaching dashboards by 60% and reconciliation breaks by 35%, saving about 12 hours a week.'},
+ {h:'Business Intelligence & Data Analyst · State of Arizona',w:'Oct 2023 – Oct 2024',
+  p:'Delivered 18 Power BI reports on Medicaid program data for 40+ program leaders, at 99.5% accuracy against source, from requirements through UAT.'},
+ {h:'Data Engineer · Target',w:'Apr 2019 – Dec 2022 (first year as intern)',
+  p:'Built Databricks PySpark and Azure Data Factory pipelines on e-commerce sales and inventory data, about 25M rows a day, shipped across 10 releases with Git and Azure DevOps.'}
+];
+document.getElementById('steps').innerHTML=roles.map(r=>`<li><h3>${esc(r.h)}</h3><div class="when">${esc(r.w)}</div><p>${esc(r.p)}</p></li>`).join('');
+
+const skills=[
+ ['Analysis & BI',['SQL','Power BI (DAX)','Tableau','Amazon QuickSight','Excel','R','A/B testing']],
+ ['Engineering & platforms',['Python','PySpark','Databricks / Delta Lake','Azure Data Factory','Snowflake','dbt','AWS (Lambda, S3, Redshift)','Oracle SQL / PL-SQL','SQL Server']],
+ ['Delivery',['Requirements & user stories','UAT & regression testing','Data validation & reconciliation','Git & Azure DevOps','Jira & Confluence','Copilot & LLM APIs']]
+];
+document.getElementById('sk').innerHTML=skills.map(([h,l])=>`<div><h3>${esc(h)}</h3><div class="chips">${l.map(s=>`<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
+
+const cb=document.getElementById('copy');
+cb.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('jagangalla01@gmail.com');cb.textContent='Copied';}catch(e){cb.textContent='Select the email above';}setTimeout(()=>cb.textContent='Copy email',2000);});
+}
+</script>
+</body>
+</html>
